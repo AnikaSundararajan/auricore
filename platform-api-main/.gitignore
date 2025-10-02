@@ -1,0 +1,11 @@
+venv/
+**/__pycache__/
+dependencies/
+lambda_package.zip
+.env
+sandbox/
+logs/
+.pytest_cache/
+
+# Local databases
+*.db 

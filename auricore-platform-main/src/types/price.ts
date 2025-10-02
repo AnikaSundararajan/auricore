@@ -1,0 +1,1 @@
+// Pricing related database structures.

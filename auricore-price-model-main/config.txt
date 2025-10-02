@@ -1,0 +1,6 @@
+cleaned_files = [
+        'cleaned_data/cleaned_4qgcbl6hee3vzhqlqflprsxdaa.json',
+        'cleaned_data/cleaned_7pqu4s76k44j3fru3lfpmgbl3a.json',
+        'cleaned_data/cleaned_522upjjcby6nlpgc6qnnzrnnc4.json',
+        'cleaned_data/cleaned_hd242yxenq7vfms76y3zqf5vqi.json'
+    ]
